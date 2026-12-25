@@ -41,9 +41,10 @@
         <name>SuperEgg</name>
     </author><guid>/posts/emacs_tip/</guid>
     <description>
-        <![CDATA[<h2 id="canlendar-的使用" class="headerLink">
-    <a href="#canlendar-%e7%9a%84%e4%bd%bf%e7%94%a8" class="header-mark"></a>canlendar 的使用</h2><p>是个管理办法，但是感觉流程不够清晰</p>
-<p>agenda的一个视图如下：</p>]]></description>
+        <![CDATA[<h2 id="常用快捷建" class="headerLink">
+    <a href="#%e5%b8%b8%e7%94%a8%e5%bf%ab%e6%8d%b7%e5%bb%ba" class="header-mark"></a>常用快捷建</h2><p>M-x window-swap-states : 交换左右2边的窗口位置</p>
+<h2 id="canlendar-的使用" class="headerLink">
+    <a href="#canlendar-%e7%9a%84%e4%bd%bf%e7%94%a8" class="header-mark"></a>canlendar 的使用</h2><p>是个管理办法，但是感觉流程不够清晰</p>]]></description>
 </item><item>
     <title>Emacs,git 常用技巧总结 </title>
     <link>/posts/20251123234403-emacs_git_%E5%B8%B8%E7%94%A8%E6%8A%80%E5%B7%A7%E6%80%BB%E7%BB%93/</link>
