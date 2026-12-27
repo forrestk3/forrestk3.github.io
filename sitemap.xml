@@ -122,8 +122,10 @@
             <loc>/series/getting-start/</loc></url><url>
             <loc>/tags/installation/</loc></url><url>
             <loc>/offline/</loc></url><url>
+            <loc>/english/our-last-best-chance-to-cool-the-earth---bill-mckibben/</loc><priority>0</priority></url><url>
             <loc>/series/</loc></url><url>
             <loc>/series/test-series/</loc></url><url>
+            <loc>/english/what-really-matters-at-the-end-of-life---bj-miller/</loc><priority>0</priority></url><url>
             <loc>/authors/_index.zh-cn/</loc></url><url>
             <loc>/tags/content/_index.zh-cn/</loc></url><url>
             <loc>/tags/installation/_index.zh-cn/</loc></url><url>
@@ -131,4 +133,5 @@
             <loc>/categories/documentation/_index.zh-cn/</loc></url><url>
             <loc>/series/test-series/_index.zh-cn/</loc></url><url>
             <loc>/series/_index.zh-cn/</loc></url><url>
+            <loc>/english/</loc></url><url>
             <loc>/tags/configuration/_index.zh-cn/</loc></url></urlset>
